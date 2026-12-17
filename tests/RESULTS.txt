@@ -1,0 +1,13 @@
+0.8.0 — development container only; no OpenMW runtime.
+PASS: all Lua scripts parsed (Lua 5.4).
+PASS: prior HUD, inventory, exchange browser, item event dispatch, favorites, deferred UI layers and native fallback (mock API).
+PASS: interaction prompts and subtitle events, range, timeout, occlusion and failure isolation (mock API).
+PASS: native dialogue XML contract, resource references and anchors at 7 window sizes (static).
+PASS: journal mode, quest filters, resolved text, UTF-8 pagination, tracking persistence, tabs and native fallback (mock API).
+PASS: new, updated and completed quest notices, text excerpt, no notification flood on load, unmapped tracking and simulated journal read error (mock API).
+PASS: journal geometry at 800x600, 1280x720, 1920x1080, 2560x1080 and 3840x2160 (mock API).
+NOT RUN: actual OpenMW 0.51 runtime, rendering, in-game input, save/load or quest events.
+PASS: magic known spells, six school filters, passive protection, native selection, powers, favorites save/load, effect pagination, inventory switch, error fallback, five resolution bounds (mock API).
+NOT RUN: actual magic selection/casting in OpenMW, visual rendering, native input bindings.
+0.9.0 — PASS: existing mock regressions rerun, Lua syntax, dialogue XML; navigation atlas visited cells, all filter, waypoint compass and save/load, native map mode, zoom, panning, interiors and five resolutions (mock API); native map XML names/types/hierarchy/texture references (static).
+NOT RUN: real OpenMW 0.51, map rendering, native note/zoom interactions, real Lua save/load and map UI events.

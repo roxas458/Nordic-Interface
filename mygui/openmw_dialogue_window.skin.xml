@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MyGUI type="Resource" version="1.1">
+  <Resource type="ResourceSkin" name="NordicDialogueTitle" size="16 16">
+    <Property key="FontName" value="Default" />
+    <Property key="TextAlign" value="Left VCenter" />
+    <BasisSkin type="SimpleText" offset="0 0 16 16" align="Stretch">
+      <State name="normal" colour="0.94 0.94 0.91" shift="0" />
+    </BasisSkin>
+  </Resource>
+  <Resource type="ResourceSkin" name="NordicDialoguePanel" size="64 64" texture="textures/nordic/dialogue_panel.png">
+    <Property key="NeedMouse" value="false" />
+    <BasisSkin type="MainSkin" offset="0 0 64 64" align="Stretch">
+      <State name="normal" offset="0 0 64 64" />
+    </BasisSkin>
+  </Resource>
+  <Resource type="ResourceSkin" name="NordicDialogueRule" size="64 4" texture="textures/nordic/dialogue_rule.png">
+    <Property key="NeedMouse" value="false" />
+    <BasisSkin type="MainSkin" offset="0 0 64 4" align="Stretch">
+      <State name="normal" offset="0 0 64 4" />
+    </BasisSkin>
+  </Resource>
+  <Resource type="ResourceSkin" name="NordicDialogueWindow" size="720 360">
+    <Property key="AutoAlpha" value="false" />
+    <Child type="Widget" skin="" offset="0 0 720 360" align="Stretch" name="Client" />
+    <Child type="TextBox" skin="NordicDialogueTitle" offset="18 25 408 28" align="Top HStretch" name="Caption" />
+  </Resource>
+  <Resource type="ResourceSkin" name="NordicDialogueTopic" size="64 24" texture="textures/nordic/dialogue_cursor.png">
+    <Property key="FontName" value="Default" />
+    <Property key="TextAlign" value="Left VCenter" />
+    <BasisSkin type="SubSkin" offset="1 5 14 14" align="Left VCenter">
+      <State name="normal" offset="0 0 16 16" />
+      <State name="highlighted" offset="16 0 16 16" />
+      <State name="pushed" offset="16 0 16 16" />
+      <State name="disabled" offset="0 0 16 16" />
+      <State name="normal_checked" offset="16 0 16 16" />
+      <State name="highlighted_checked" offset="16 0 16 16" />
+      <State name="pushed_checked" offset="16 0 16 16" />
+      <State name="disabled_checked" offset="0 0 16 16" />
+    </BasisSkin>
+    <BasisSkin type="SimpleText" offset="20 0 42 24" align="Stretch">
+      <State name="normal" colour="0.76 0.78 0.77" shift="0" />
+      <State name="highlighted" colour="1 1 1" shift="0" />
+      <State name="pushed" colour="0.90 0.91 0.90" shift="0" />
+      <State name="disabled" colour="0.43 0.45 0.44" shift="0" />
+      <State name="normal_checked" colour="1 1 1" shift="0" />
+      <State name="highlighted_checked" colour="1 1 1" shift="0" />
+      <State name="pushed_checked" colour="0.90 0.91 0.90" shift="0" />
+      <State name="disabled_checked" colour="0.43 0.45 0.44" shift="0" />
+    </BasisSkin>
+  </Resource>
+  <Resource type="ResourceSkin" name="NordicDialogueTopics" size="256 180">
+    <Property key="ListItemSkin" value="NordicDialogueTopic" />
+    <Child type="Widget" skin="" offset="3 3 250 174" align="Stretch" name="Client" />
+  </Resource>
+</MyGUI>

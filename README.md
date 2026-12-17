@@ -4,8 +4,6 @@ A Skyrim-inspired interface overhaul for The Elder Scrolls III: Morrowind, power
 
 **Version:** 0.9.0 Alpha | **Target:** OpenMW 0.51.0
 
-The complete source package is pending import.
-
 ## Features
 - Nordic HUD, compass, interaction prompts and ambient subtitles.
 - List-based inventory and spell menus, favorites and quest journal.
@@ -26,7 +24,7 @@ True 3D item previews are not implemented. Barter and item transfers use the nat
 
 ## Русский
 
-Nordic Interface — переработка интерфейса Morrowind в стилистике Skyrim для OpenMW 0.51.0. Установите папку мода через Data Directories и включите NordicInterface.omwscripts в Content Files. Используйте отдельное тестовое сохранение. Для полного отключения удалите также каталог данных мода.
+Nordic Interface — переработка интерфейса Morrowind в стилистике Skyrim для OpenMW 0.51.0. Установите папку мода через Data Directories и включите NordicInterface.omwscripts в Content Files. Используйте отдельное тестовое сохранение. Для полного отключения удалите также каталог данных мода. Подробности: [README.ru.txt](README.ru.txt).
 
 ## Credits and licensing
-Independent fan project. Not affiliated with Bethesda or the OpenMW team. No original Skyrim or Morrowind game assets are bundled. Native MyGUI layout adaptations are based on OpenMW 0.51.0; see [upstream licensing](https://github.com/OpenMW/openmw/tree/openmw-0.51.0). Third-party notices and license terms must accompany the source distribution.
+Independent fan project. Not affiliated with Bethesda or the OpenMW team. No original Skyrim or Morrowind game assets are bundled. Native MyGUI layout adaptations are based on OpenMW 0.51.0; see [third-party notices](THIRD_PARTY_NOTICES.md).

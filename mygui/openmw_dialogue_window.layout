@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MyGUI type="Layout">
+  <Widget type="Window" skin="NordicDialogueWindow" layer="Windows" position="0 0 720 360" name="_Main">
+    <Property key="MinSize" value="420 230" />
+    <Property key="AutoAlpha" value="false" />
+    <Widget type="Widget" skin="NordicDialoguePanel" position="444 4 268 205" align="Right VStretch">
+      <Property key="NeedMouse" value="false" />
+    </Widget>
+    <Widget type="Widget" skin="NordicDialoguePanel" position="4 208 712 120" align="Bottom HStretch">
+      <Property key="NeedMouse" value="false" />
+    </Widget>
+    <Widget type="Widget" skin="NordicDialogueRule" position="18 56 408 4" align="Top HStretch">
+      <Property key="NeedMouse" value="false" />
+    </Widget>
+    <Widget type="Widget" skin="NordicDialogueRule" position="16 207 688 4" align="Bottom HStretch">
+      <Property key="NeedMouse" value="false" />
+    </Widget>
+    <Widget type="Widget" skin="" position="16 216 688 104" align="Bottom HStretch">
+      <Widget type="BookPage" skin="MW_BookPage" position="0 0 688 104" align="Stretch" name="History" />
+    </Widget>
+    <Widget type="ScrollBar" skin="MW_VScroll" position="690 216 14 104" align="Right Bottom" name="VScroll">
+      <Property key="Visible" value="false" />
+    </Widget>
+    <Widget type="ProgressBar" skin="MW_Progress_Blue" position="455 9 250 18" align="Right Top" name="Disposition">
+      <Widget type="TextBox" skin="ProgressText" position="0 0 250 14" align="Right VCenter" name="DispositionText">
+        <Property key="NeedMouse" value="false" />
+      </Widget>
+    </Widget>
+    <Widget type="MWList" skin="NordicDialogueTopics" position="450 32 258 169" align="Right VStretch" name="TopicsList" />
+    <Widget type="Button" skin="NordicDialogueTopic" position="478 330 230 26" align="Right Bottom" name="ByeButton">
+      <Property key="Caption" value="#{sGoodbye}" />
+      <Property key="NeedKey" value="true" />
+    </Widget>
+  </Widget>
+</MyGUI>

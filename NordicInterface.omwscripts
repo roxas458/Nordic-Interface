@@ -1,0 +1,2 @@
+GLOBAL: scripts/nordic/locations.lua
+PLAYER: scripts/nordic/player.lua
