@@ -1,0 +1,32 @@
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local OpenMW configuration, saves and logs
+/openmw.cfg
+/settings.cfg
+/*.log
+/saves/
+*.omwsave
+
+# Build and distribution outputs
+/build/
+/dist/
+*.zip
+
+# Original game data (never distribute)
+/Data Files/
+*.esm
+*.bsa
+
+# Screenshots are not published yet
+/screenshots/
